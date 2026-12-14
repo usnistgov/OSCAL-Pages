@@ -196,7 +196,8 @@ Explore upcoming workshop schedules and access recordings and materials from pas
 ### 2027
 | Date | Time | Title | Presenter & Affiliation | Recording & Materials |
 | :--: | :--: | :------------------: | :---------------------: | :--: |
-| **2027/02/17 <span style="color: blue;">[UPCOMING]</span>** | 11:00AM-12:00PM EDT | OSCAL at Small Scale: HIPAA Security Rule Evidence Without a GRC Team | **Elijah Fernandez**, MSW, PMP, CISSP, Co-Founder and Chief Technology Officer, *CEREVITY Health, Inc.* | *Recording will be available once the workshop concludes.*  |
+| **2027/03/17 <span style="color: blue;">[UPCOMING]</span>** | 11:00AM-12:00PM EDT | To Be Announced | To Be Announced | *Recording will be available once the workshop concludes.*  |
+| **2027/01/20 <span style="color: blue;">[UPCOMING]</span>** | 11:00AM-12:00PM EDT | The World of Possible: Building CyberCraft, a Desktop OSCAL Application | **Brian J. Ruf**, Strategist and Solution Architect (OSCAL Co-Creator), *Ruf Risk* | *Recording will be available once the workshop concludes.*  |
 
 
 
